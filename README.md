@@ -16,6 +16,9 @@ whole-build comparisons, RAM completion and owned-kit reuse preferences are
 retired from the active experience. RAM capacity and type remain useful filters
 for buying individual memory kits.
 
+> **Notifications are off** as of December 7, 2026. See
+> [how to turn them back on](docs/notifications-off.md).
+
 ## Steam: is this the price to buy at?
 
 Steam tells you a wishlisted game is 40% off. It does not tell you whether 40%
